@@ -1,0 +1,36 @@
+[
+  {
+    "lead_id": "L-101",
+    "action": "Reversed approval; restored 2026-12-02",
+    "timestamp": "2026-12-04",
+    "previous_date": "2026-12-02",
+    "approved_date": "2026-12-04"
+  },
+  {
+    "lead_id": "L-101",
+    "action": "User approved follow-up date 2026-12-04",
+    "timestamp": "2026-12-04",
+    "previous_date": "2026-12-02",
+    "approved_date": "2026-12-04"
+  },
+  {
+    "lead_id": "L-102",
+    "action": "Reversed approval and cleared follow-up date",
+    "timestamp": "2026-12-04"
+  },
+  {
+    "lead_id": "L-101",
+    "action": "Reversed approval and restored original follow-up date 2026-12-02",
+    "timestamp": "2026-12-04"
+  },
+  {
+    "lead_id": "L-102",
+    "action": "User approved follow-up date 2026-12-07",
+    "timestamp": "2026-12-04"
+  },
+  {
+    "lead_id": "L-101",
+    "action": "User approved follow-up date 2026-12-04",
+    "timestamp": "2026-12-04"
+  }
+]
